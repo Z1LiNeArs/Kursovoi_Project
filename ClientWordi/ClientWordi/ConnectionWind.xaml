@@ -1,0 +1,25 @@
+﻿<Window x:Class="ClientWordi.ConnectionWind"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ClientWordi"
+        mc:Ignorable="d"
+        Title="ConnectionWind" Height="350" Width="400"  Foreground="AntiqueWhite" Background="LightGray">
+    <Grid>
+        <Label HorizontalAlignment="Center" VerticalAlignment="Center" Content="Enter ID" FontSize="50" Foreground="Gray" Margin="0,0,0,120" FontWeight="Bold"></Label>
+        <TextBox x:Name="ConnID"  HorizontalAlignment="Center" VerticalAlignment="Center" Height="50" Margin="0,30,0,0" Width="200" FontSize="30" FontWeight="Bold" Foreground="Gray"></TextBox>
+         <Button HorizontalAlignment="Center"  Width="150" Height="40" Margin="0,150,0,0" FontWeight="Black" FontSize="15" VerticalAlignment="Center" Click="BtnConnectGame">
+            <Button.Template>
+                <ControlTemplate TargetType="Button">
+                    <Border CornerRadius="25" Background="LightGreen" BorderBrush="LightCyan" BorderThickness="2">
+                        <ContentPresenter HorizontalAlignment="Center" 
+                         VerticalAlignment="Center"
+                         TextBlock.Foreground="Azure"
+                         Content="Create Game" />
+                    </Border>
+                </ControlTemplate>
+            </Button.Template>
+        </Button>
+    </Grid>
+</Window>

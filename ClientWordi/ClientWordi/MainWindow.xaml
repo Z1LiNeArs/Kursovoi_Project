@@ -1,0 +1,41 @@
+﻿<Window x:Class="ClientWordi.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ClientWordi"
+        mc:Ignorable="d"
+        Title="Wordi" Height="400" Width="800" FontWeight="Black" Foreground="AntiqueWhite" Background="LightGray">
+    <Grid Margin="0,0,0,-6">
+        <Label Content="HeLLo, My Friend!!!" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="0,0,0,150" FontSize="40" FontWeight="ExtraBold" Foreground="Gray"></Label>
+        <Button HorizontalAlignment="Center"  Width="100" Height="90" Margin="0,40,160,0" FontWeight="Black" FontSize="15" VerticalAlignment="Center" Click="BtnCretGame">
+            <Button.Template>
+                <ControlTemplate TargetType="Button">
+                    <Border CornerRadius="25" Background="LightBlue" BorderBrush="LightCyan" BorderThickness="2">
+                        <ContentPresenter HorizontalAlignment="Center" 
+                                VerticalAlignment="Center"
+                                TextBlock.Foreground="Azure"
+                                Content="Create Game" />
+                    </Border> 
+                </ControlTemplate>
+            </Button.Template>
+
+        </Button>
+
+
+        <Button Content="Подключиться" HorizontalAlignment="Center"  Width="100" Height="90" Margin="160,40,0,0" FontSize="15"  FontWeight="Black" VerticalAlignment="Center" Click="BtnConnGame">
+            <Button.Template>
+                <ControlTemplate TargetType="Button">
+                    <Border CornerRadius="25" Background="LightBlue" BorderBrush="LightCyan" BorderThickness="2">
+                        <ContentPresenter HorizontalAlignment="Center" 
+                     VerticalAlignment="Center"
+                     TextBlock.Foreground="Azure"
+                     Content="Connetion" />
+                    </Border>
+                </ControlTemplate>
+            </Button.Template>
+        </Button>
+                
+
+    </Grid>
+</Window>

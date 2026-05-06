@@ -1,0 +1,30 @@
+﻿<Window x:Class="ClientWordi.GameStartWind"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ClientWordi"
+        mc:Ignorable="d"
+        Title="GameStartWind" Height="600" Width="500" Foreground="AntiqueWhite" Background="LightGray">
+    <Grid>
+        <TextBox x:Name="CWord" VerticalAlignment="Top" IsEnabled="False" Background="LightGray" FontSize="30" FontWeight="Black"  BorderBrush="GreenYellow" BorderThickness="5" HorizontalAlignment="Center" Height="50" Width="200" Margin="20" ></TextBox>
+        <TextBox x:Name="text1" HorizontalAlignment="Center" BorderBrush="AliceBlue" BorderThickness="3"  Text="" FontSize="50" Margin="0,0,0,330" FontWeight="Black"  Background="LightGray" Foreground="Black" VerticalAlignment="Center" TextAlignment="Center" Width="200" Height="70"/>
+        <TextBox x:Name="text2" HorizontalAlignment="Center" BorderBrush="AliceBlue" IsEnabled="False" BorderThickness="3" FontSize="50" Margin="0,0,0,170" FontWeight="Black"  Background="LightGray" Foreground="Black" VerticalAlignment="Center" TextAlignment="Center" Width="200" Height="70"/>
+        <TextBox x:Name="text3" HorizontalAlignment="Center" BorderBrush="AliceBlue" IsEnabled="False" BorderThickness="3" FontSize="50" Margin="0,0,0,0" FontWeight="Black"  Background="LightGray" Foreground="Black" VerticalAlignment="Center" TextAlignment="Center" Width="200" Height="70"/>
+        <TextBox x:Name="text4" HorizontalAlignment="Center" BorderBrush="AliceBlue" IsEnabled="False" BorderThickness="3" FontSize="50" Margin="0,170,0,0" FontWeight="Black"  Background="LightGray" Foreground="Black" VerticalAlignment="Center" TextAlignment="Center" Width="200" Height="70"/>
+       
+        <Button HorizontalAlignment="Center"  Width="200" Height="60" Margin="0,340,0,0" FontWeight="Black" FontSize="15" VerticalAlignment="Center" Click="CheckWord">
+            <Button.Template>
+                <ControlTemplate TargetType="Button">
+                    <Border CornerRadius="25" Background="LightBlue" BorderBrush="LightCyan" BorderThickness="2">
+                        <ContentPresenter HorizontalAlignment="Center" 
+                         VerticalAlignment="Center"
+                         TextBlock.Foreground="Azure"
+                         Content="Create Game" />
+                    </Border>
+                </ControlTemplate>
+            </Button.Template>
+
+        </Button>
+    </Grid>
+</Window>

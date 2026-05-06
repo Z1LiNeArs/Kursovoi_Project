@@ -1,0 +1,26 @@
+﻿<Window x:Class="ClientWordi.Window1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ClientWordi"
+        mc:Ignorable="d"
+        Title="CreateGameRoom" Height="450" Width="600" Background="LightGray">
+    <Grid>
+        <Button HorizontalAlignment="Center"  Width="200" Height="90" Margin="0,200,0,0" FontWeight="Black" VerticalAlignment="Center" FontSize="24" Click="SendDataButton_Click">
+            <Button.Template>
+                <ControlTemplate TargetType="Button">
+                    <Border CornerRadius="25" Background="LightGreen" BorderBrush="LightCyan" BorderThickness="2">
+                        <ContentPresenter HorizontalAlignment="Center" 
+                         VerticalAlignment="Center"
+                         TextBlock.Foreground="Azure"
+                         Content="StartGame" />
+                    </Border>
+                </ControlTemplate>
+            </Button.Template>
+
+        </Button>
+        <Label Content="Suggest your word." FontSize="50" FontWeight="Black" Foreground="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,0,0,265"/>
+        <TextBox x:Name="GuessWord" Height="75" Width="200" HorizontalAlignment="Center"  VerticalAlignment="Center" TextAlignment="Center"  Margin="0,0,0,50" Text="" Background="LightBlue" Foreground="Black" FontSize="60" FontWeight="Bold" TextChanged="GuessWord_TextChanged" />
+    </Grid>
+</Window>
